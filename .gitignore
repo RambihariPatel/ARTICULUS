@@ -1,0 +1,28 @@
+# Visual Studio build artifacts
+Debug/
+Release/
+x64/
+Win32/
+.vs/
+ipch/
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.aps
+*.ncb
+*.pch
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.log
+*.lastbuildstate
+
+# CMake / local build outputs
+build/
+bin/
+*.exe
+*.o
+*.a
